@@ -1,0 +1,20 @@
+{% extends 'face/home.html' %}
+{% block content %}
+<div class="container">
+  <div class="row">
+    <div class="col-md-12 card mb-4  mt-3 left  top">
+      <div class="card-body">
+        <img id="imageD" class="rounded mx-auto d-block" src="{{ new_p.face.url }}" alt="Aperçu de l'image" style="max-width: 100%; height: auto;">
+        <div class="alert alert-secondary alert-dismissible fade show mb-3" role="alert">
+          {{user.name}} l'émotion détectée sur ta photo est la {{Emotion}}.
+        </div>
+        <a href="{% url 'home' %}" class="btn btn-primary">Recommencer</a>
+      </div>
+      
+    </div>
+    
+  </div>
+</div>
+      
+
+{% endblock content %}
